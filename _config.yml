@@ -1,0 +1,6 @@
+title: jengfad
+description: My personal blog
+theme: minima
+
+plugins:
+  - jekyll-feed
